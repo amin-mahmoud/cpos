@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["resources/js/*"]
+        },
+        "jsx": "preserve",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "target": "ESNext",
+        "checkJs": false,
+        "strict": false
+    },
+    "include": ["resources/js/**/*.js", "resources/js/**/*.vue"],
+    "exclude": ["node_modules", "vendor"]
+}
